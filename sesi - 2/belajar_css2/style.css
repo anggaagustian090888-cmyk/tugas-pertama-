@@ -1,0 +1,57 @@
+table {
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ td {
+    padding: 15px;
+}
+
+/* section 1 menu  */
+.container {
+    background-color: aquamarine;
+    
+}
+
+.container td a {
+    text-decoration: none;
+    color: crimson;
+}
+
+/* section 2 : Judul Kiri & Gambar Kanan  */
+.ratih table {
+    background-color: darkcyan;
+}
+
+.ratih h1 {
+    color: brown;
+}
+
+.ratih p {
+    color: brown;
+}
+
+button {
+    border-radius: 10px;
+}
+
+/* section 3 : biodata 6 box  */
+
+.jin {
+    background-color: burlywood;
+    color: darkred;
+}
+
+/* section 4 : portfolio  */
+.jungkook {
+  background-color: darkseagreen; 
+  color: khaki; 
+}
+
+/* section 5 : Contact  */
+.suga {
+    background-color: darkgoldenrod;
+}
+
+
+
+
